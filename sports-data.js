@@ -46,11 +46,6 @@ window.RUWWAD_SPORTS = {
       ]
     },
     {
-      name: "Arm Wrestling Girls",
-      status: "upcoming",
-      winners: []
-    },
-    {
       name: "Arm Wrestling Boys",
       status: "finished",
       winners: [
@@ -70,16 +65,15 @@ window.RUWWAD_SPORTS = {
       winners: []
     },
     {
-      name: "Table Tennis Girls",
+      name: "Badminton Girls",
       status: "upcoming",
       winners: []
     },
     {
-      name: "Table Tennis Boys",
+      name: "Badminton Boys",
       status: "upcoming",
       winners: []
     },
-
 
   ]
 };
