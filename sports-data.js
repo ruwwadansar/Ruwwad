@@ -29,13 +29,21 @@ window.RUWWAD_SPORTS = {
     */
    {
       name: "Chess Girls",
-      status: "upcoming",
-      winners: []
+      status: "finished",
+      winners: [
+        { place: 1, name: "Mufliha", group: "Green" },
+        { place: 2, name: "Hishana Thesni", group: "White" },
+        { place: 3, name: "Minnath", group: "Red" }
+      ]
     },
     {
       name: "Chess Boys",
-      status: "upcoming",
-      winners: []
+      status: "finished",
+      winners: [
+        { place: 1, name: "Nufais", group: "White" },
+        { place: 2, name: "Ishaq", group: "Blue" },
+        { place: 3, name: "Sahad", group: "Blue" }
+      ]
     },
     {
       name: "Arm Wrestling Girls",
