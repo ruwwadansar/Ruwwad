@@ -52,8 +52,12 @@ window.RUWWAD_SPORTS = {
     },
     {
       name: "Arm Wrestling Boys",
-      status: "upcoming",
-      winners: []
+      status: "finished",
+      winners: [
+        { place: 1, name: "Adeel Abdurahman", group: "Blue" },
+        { place: 2, name: "Nabeel Abdul Bari", group: "Green" },
+        { place: 3, name: "Hani Muhammad Shareef", group: "White" }
+      ]
     },
     {
       name: "Rubix Cube Girls",
