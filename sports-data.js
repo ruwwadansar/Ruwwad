@@ -9,7 +9,7 @@ window.RUWWAD_SPORTS = {
     { name: "White", color: "#cfd4dc" }
   ],
   points: { first: 5, second: 3, third: 1 },
-  totalStudents: 0,
+  totalStudents: 434,
   events: [
     /* Add actual events here. Example:
     {
