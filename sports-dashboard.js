@@ -3,7 +3,17 @@
  const $=id=>document.getElementById(id), medals={1:"🥇",2:"🥈",3:"🥉"};
  const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
  const done=d.events.filter(e=>e.status==="finished"), scores=Object.fromEntries(d.groups.map(g=>[g.name,0]));
- done.forEach(e=>(e.winners||[]).forEach(w=>{if(scores[w.group]!==undefined)scores[w.group]+=Number(d.points[["","first","second","third"][w.place]]||0)}));
+ done.forEach(e => {
+  const eventPoints = e.points || d.points;
+
+  (e.winners || []).forEach(w => {
+    if (scores[w.group] !== undefined) {
+      scores[w.group] += Number(
+        eventPoints[["", "first", "second", "third"][w.place]] || 0
+      );
+    }
+  });
+});
  const ranked=[...d.groups].sort((a,b)=>scores[b.name]-scores[a.name]), total=Object.values(scores).reduce((a,b)=>a+b,0);
  const stat=(n,t)=>`<div class="sports-stat"><strong>${n}</strong><span>${t}</span></div>`;
  $("pageStats").innerHTML=stat(d.events.length,"Total sports items")+stat(done.length,"Completed")+stat(d.totalStudents||"—","Total students");
