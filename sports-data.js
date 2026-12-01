@@ -46,6 +46,15 @@ window.RUWWAD_SPORTS = {
       ]
     },
     {
+      name: "Arm Wrestling Girls",
+      status: "finished",
+      winners: [
+        { place: 1, name: "Fathima Naja", group: "White" },
+        { place: 2, name: "Rasha", group: "Blue" },
+        { place: 3, name: "Shareefa", group: "Green" }
+      ]
+    },
+    {
       name: "Arm Wrestling Boys",
       status: "finished",
       winners: [
@@ -56,24 +65,43 @@ window.RUWWAD_SPORTS = {
     },
     {
       name: "Rubix Cube Girls",
-      status: "upcoming",
-      winners: []
+      status: "finished",
+      winners: [
+        { place: 1, name: "Nuha", group: "White" },
+        { place: 2, name: "Shaima", group: "Blue" },
+        { place: 3, name: "Asma", group: "White" }
+      ]
     },
     {
       name: "Rubix Cube Boys",
-      status: "upcoming",
-      winners: []
+      status: "finished",
+      winners: [
+        { place: 1, name: "Sahad PV", group: "White" },
+        { place: 2, name: "Nihal", group: "Red" },
+        { place: 3, name: "Hadiq", group: "White" }
+      ]
     },
     {
-      name: "Badminton Girls",
-      status: "upcoming",
-      winners: []
+      name: "Badminton (S)",
+      status: "finished",
+      winners: [
+        { place: 1, name: "Raees", group: "Green" },
+        { place: 2, name: "Nihal", group: "Red" },
+        { place: 3, name: "Adeel Abdurahman", group: "Blue" }
+      ]
     },
     {
-      name: "Badminton Boys",
-      status: "upcoming",
-      winners: []
-    },
+  name: "Badminton Group",
+  status: "finished",
+  resultType: "group",
+  points: { first: 10, second: 5, third: 3 },
+  winners: [
+    { place: 1, group: "Green" },
+    { place: 2, group: "Red" },
+    { place: 3, group: "Blue" }
+  ]
+}
+
 
   ]
 };
