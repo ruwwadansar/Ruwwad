@@ -82,25 +82,27 @@ window.RUWWAD_SPORTS = {
       ]
     },
     {
-      name: "Badminton (S)",
-      status: "finished",
-      winners: [
-        { place: 1, name: "Raees", group: "Green" },
-        { place: 2, name: "Nihal", group: "Red" },
-        { place: 3, name: "Adeel Abdurahman", group: "Blue" }
-      ]
-    },
-    {
-  name: "Badminton Group",
+  name: "Badminton Singles",
+  resultType: "individual",
   status: "finished",
+  points: { first: 5, second: 3, third: 1 },
+  winners: [
+    { place: 1, name: "Raees", group: "Green" },
+    { place: 2, name: "Nihal", group: "Red" },
+    { place: 3, name: "Adeel Abdurahman", group: "Blue" }
+  ]
+},
+    {
+  name: "Badminton Doubles",
   resultType: "group",
+  status: "finished",
   points: { first: 10, second: 5, third: 3 },
   winners: [
-    { place: 1, name: "Green" },
-    { place: 2, name: "Red" },
-    { place: 3, name: "Blue" }
+    { place: 1, group: "Green" },
+    { place: 2, group: "Red" },
+    { place: 3, group: "Blue" }
   ]
-}
+},
 
 
   ]
