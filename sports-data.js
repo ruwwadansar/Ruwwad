@@ -96,9 +96,9 @@ window.RUWWAD_SPORTS = {
   resultType: "group",
   points: { first: 10, second: 5, third: 3 },
   winners: [
-    { place: 1, group: "Green" },
-    { place: 2, group: "Red" },
-    { place: 3, group: "Blue" }
+    { place: 1, name: "Green" },
+    { place: 2, name: "Red" },
+    { place: 3, name: "Blue" }
   ]
 }
 
