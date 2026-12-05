@@ -6,7 +6,8 @@
 <link rel="icon" type="image/png" href="images/ruwwad-bird.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="ruwwad-scroll.css"></head><body>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <div class="topline">RUWWAD STUDENTS' UNION <span>·</span> A NEW CHAPTER BEGINS</div>
 <header class="header"><nav class="wrap nav">
@@ -21,12 +22,42 @@
   </div>
 </nav></header>
 <main>
-<section class="hero"><div class="wrap hero-grid">
- <div><p class="eyebrow">THE STUDENTS' UNION · 2026</p><h1>Lead with purpose.<br><span>Grow together.</span></h1>
- <p class="intro">A student-led community for leadership, creativity and campus unity. Bringing students together to share ideas and make college life more meaningful.</p>
- <div class="actions"><a class="btn" href="about.html">Discover RUWWAD ↗</a><a class="simplelink" href="team.html">Meet the team →</a></div>
- </div><div class="logo-panel"><img src="images/ruwwad-logo.jpg" alt="RUWWAD logo"></div>
-</div></section>
+<div class="ruwwad-progress" aria-hidden="true"></div>
+<section class="ruwwad-journey" aria-label="The RUWWAD journey">
+  <div class="ruwwad-stage">
+    <div class="ruwwad-stage-inner">
+      <div class="ruwwad-copy">
+        <article class="ruwwad-chapter is-active">
+          <span class="ruwwad-kicker">THE STUDENTS' UNION · 2026–27</span>
+          <h1>Lead with <span>purpose.</span><br>Grow together.</h1>
+          <p>A student-led community for leadership, creativity and campus unity. A new chapter begins with every student.</p>
+        </article>
+        <article class="ruwwad-chapter">
+          <span class="ruwwad-kicker">01 / EVERY VOICE MATTERS</span>
+          <h2>A platform for <span>every student.</span></h2>
+          <p>Every student has ideas to share, talents to discover and a voice worth hearing. RUWWAD brings those voices together.</p>
+        </article>
+        <article class="ruwwad-chapter">
+          <span class="ruwwad-kicker">02 / IDEAS INTO ACTION</span>
+          <h2>Turn ideas into <span>experiences.</span></h2>
+          <p>From sports and arts to campus programmes, participation becomes the beginning of something memorable.</p>
+        </article>
+        <article class="ruwwad-chapter">
+          <span class="ruwwad-kicker">03 / ONE UNION</span>
+          <h2>Many talents.<br><span>One RUWWAD.</span></h2>
+          <p>Different people, shared purpose. Together, we make college life more meaningful.</p>
+          <div class="actions"><a class="btn" href="about.html">Discover RUWWAD ↗</a><a class="simplelink" href="team.html">Meet the team →</a></div>
+        </article>
+      </div>
+      <div class="ruwwad-visual" aria-hidden="true">
+        <div class="ruwwad-orbit"></div><span class="ruwwad-orbit-dot"></span>
+        <div class="ruwwad-logo-wrap"><img src="images/ruwwad-logo.jpg" alt=""></div>
+      </div>
+    </div>
+    <ol class="ruwwad-steps" aria-hidden="true"><li class="is-active">Purpose</li><li>Voices</li><li>Action</li><li>Together</li></ol>
+    <div class="ruwwad-scroll-hint" aria-hidden="true"><span>Scroll to explore</span><i></i></div>
+  </div>
+</section>
 <section class="section"><div class="wrap two-col"><div><p class="eyebrow">01 / ABOUT RUWWAD</p><h2>A platform for<br><span>every student.</span></h2></div>
 <div><p class="bodycopy">RUWWAD is a platform where every student gets the opportunity to express their ideas, discover their talents, and make their voices heard. It brings students together through leadership, creativity, teamwork, and shared experiences. We believe every student has something unique to contribute, and RUWWAD provides the space to grow, participate, and create a positive impact. Together, we build a community where every voice matters and every student belongs.</p><a class="simplelink" href="about.html">Read about us →</a></div></div></section>
 
@@ -179,11 +210,11 @@
           <article class="wisdom-card">
             <div class="wisdom-card-glow"></div>
             <div class="wisdom-photo">
-              <img src="images/advisors/iqac-coordinator.jpeg" alt="Prof. M Abdu Rab">
+              <img src="images/advisors/iqac-coordinator.jpeg" alt="Prof. M Abdur Rab">
             </div>
             <div class="wisdom-content">
               <span class="wisdom-role">IQAC CO-ORDINATOR</span>
-              <h3>Prof. M Abdu Rab</h3>
+              <h3>Prof. M Abdur Rab</h3>
               <div class="wisdom-quote">“</div>
               <p>
                 Lorem ipsum dolor sit amet, consectetur adipiscing elit.
@@ -339,5 +370,6 @@
   </div>
 </footer>
 <script src="script.js"></script>
+<script src="ruwwad-scroll.js"></script>
 </body>
 </html>
