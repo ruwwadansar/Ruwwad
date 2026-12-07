@@ -85,7 +85,6 @@ window.RUWWAD_SPORTS = {
   name: "Badminton Singles",
   resultType: "individual",
   status: "finished",
-  points: { first: 5, second: 3, third: 1 },
   winners: [
     { place: 1, name: "Raees", group: "Green" },
     { place: 2, name: "Nihal", group: "Red" },
@@ -94,8 +93,8 @@ window.RUWWAD_SPORTS = {
 },
     {
   name: "Badminton Doubles",
-  resultType: "group",
   status: "finished",
+  resultType: "group",
   points: { first: 10, second: 5, third: 3 },
   winners: [
     { place: 1, name: "Green" },
@@ -103,6 +102,11 @@ window.RUWWAD_SPORTS = {
     { place: 3, name: "Blue" }
   ]
 },
+{
+      name: "Table Tennis",
+      status: "upcoming",
+      winners: []
+    }
 
 
   ]
