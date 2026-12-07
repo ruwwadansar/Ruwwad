@@ -27,7 +27,29 @@
     </div>
 </section>
 
-<section class="sports-shell sports-content"><div class="sports-section-head"><div><p class="sports-eyebrow">THE COMPETITION</p><h2>Sports events</h2></div><span class="sports-live-tag"><i></i> Results dashboard</span></div><div class="sports-stats" id="pageStats"></div><div class="sports-event-grid" id="eventGrid"></div><p class="sports-empty-note" id="emptyNote">Sports events and results will appear here once they are added to <code>sports-data.js</code>.</p></section>
+<section class="sports-shell sports-content"><div class="sports-section-head"><div><p class="sports-eyebrow">THE COMPETITION</p><h2>Sports events</h2></div><span class="sports-live-tag"><i></i> Results dashboard</span></div><div class="sports-stats" id="pageStats"></div><!-- INDIVIDUAL RESULTS -->
+<div class="sports-result-section">
+  <div class="sports-result-heading">
+    <h3>Individual Results</h3>
+    <span>STUDENT-WISE · 5 : 3 : 1</span>
+  </div>
+  <div class="sports-event-grid" id="individualEventGrid"></div>
+  <p class="sports-empty-note" id="individualEmpty">
+    Individual event results will appear here.
+  </p>
+</div>
+
+<!-- GROUP RESULTS -->
+<div class="sports-result-section">
+  <div class="sports-result-heading">
+    <h3>Group Results</h3>
+    <span>GROUP-WISE · 10 : 5 : 3</span>
+  </div>
+  <div class="sports-event-grid" id="groupEventGrid"></div>
+  <p class="sports-empty-note" id="groupEmpty">
+    Group event results will appear here.
+  </p>
+</div><p class="sports-empty-note" id="emptyNote">Sports events and results will appear here once they are added to <code>sports-data.js</code>.</p></section>
 </main>
 <footer class="sports-footer"><div class="sports-shell"><a href="activities.html">← Back to Activities</a><span>© 2026 RUWWAD Students' Union · Ansar Arabic College, Valavannur</span></div></footer>
 <div class="sports-modal" id="liveModal" aria-hidden="true"><div class="sports-modal-backdrop" data-close="liveModal"></div><section class="sports-modal-panel" role="dialog" aria-modal="true" aria-labelledby="liveTitle">
@@ -37,7 +59,19 @@
 </section></div>
 <div class="sports-modal" id="historyModal" aria-hidden="true"><div class="sports-modal-backdrop" data-close="historyModal"></div><section class="sports-modal-panel sports-history-panel" role="dialog" aria-modal="true" aria-labelledby="historyTitle">
 <div class="sports-modal-head"><div><p class="sports-eyebrow">ALL COMPLETED EVENTS</p><h2 id="historyTitle">Full History</h2></div><button class="sports-close" data-close="historyModal" aria-label="Close">×</button></div>
-<div class="sports-history-toolbar"><input id="historySearch" type="search" placeholder="Search sports item or winner..."><select id="groupFilter" aria-label="Filter by group"><option value="all">All groups</option><option>Red</option><option>Green</option><option>Blue</option><option>White</option></select></div><div class="sports-history-grid" id="historyGrid"></div><p class="sports-empty-note" id="historyEmpty">Completed event results will be listed here.</p>
+<div class="sports-history-toolbar"><input id="historySearch" type="search" placeholder="Search sports item or winner..."><select id="groupFilter" aria-label="Filter by group"><option value="all">All groups</option><option>Red</option><option>Green</option><option>Blue</option><option>White</option></select></div><div id="individualHistorySection" class="sports-result-section">
+  <div class="sports-result-heading">
+    <h3>Individual Results</h3>
+  </div>
+  <div class="sports-history-grid" id="individualHistoryGrid"></div>
+</div>
+
+<div id="groupHistorySection" class="sports-result-section">
+  <div class="sports-result-heading">
+    <h3>Group Results</h3>
+  </div>
+  <div class="sports-history-grid" id="groupHistoryGrid"></div>
+</div><p class="sports-empty-note" id="historyEmpty">Completed event results will be listed here.</p>
 </section></div>
 <script src="script.js"></script><script src="sports-data.js"></script><script src="sports-dashboard.js"></script>
 </body></html>
