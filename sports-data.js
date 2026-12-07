@@ -103,10 +103,26 @@ window.RUWWAD_SPORTS = {
   ]
 },
 {
-      name: "Table Tennis",
-      status: "upcoming",
-      winners: []
-    }
+  name: "Table Tennis Singles",
+  status: "finished",
+  resultType: "individual",
+  winners: [
+    { place: 1, name: "Shabil", group: "Green" },
+    { place: 2, name: "Ayman", group: "White" },
+    { place: 3, name: "Nahayan", group: "Red" }
+  ]
+},
+     {
+  name: "Table Tennis Doubles",
+  status: "finished",
+  resultType: "group",
+  points: { first: 10, second: 5, third: 3 },
+  winners: [
+    { place: 1, name: "White" },
+    { place: 2, name: "Green" },
+    { place: 3, name: "Red" }
+  ]
+},
 
 
   ]
