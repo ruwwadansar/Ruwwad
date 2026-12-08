@@ -19,7 +19,9 @@
     })[char]);
 
   const groupPoints = { first: 10, second: 5, third: 3 };
-  const done = d.events.filter(event => event.status === "finished");
+  const done = d.events
+  .filter(event => event.status === "finished")
+  .reverse();
 
   // Individual events use 5:3:1.
   // Group events use 10:5:3 unless custom points are supplied.
@@ -134,30 +136,35 @@ const subLabel = isGroup
     `;
   };
 
-  // Separate individual and group events.
-  const individualEvents = d.events.filter(
-    event => event.resultType !== "group"
-  );
+  // Show upcoming events first, followed by latest completed results.
+const individualEvents = [
+  ...d.events.filter(event =>
+    event.resultType !== "group" && event.status !== "finished"
+  ),
+  ...done.filter(event => event.resultType !== "group")
+];
 
-  const groupEvents = d.events.filter(
-    event => event.resultType === "group"
-  );
+const groupEvents = [
+  ...d.events.filter(event =>
+    event.resultType === "group" && event.status !== "finished"
+  ),
+  ...done.filter(event => event.resultType === "group")
+];
 
-  $("individualEventGrid").innerHTML =
-    individualEvents.map(eventCard).join("");
+$("individualEventGrid").innerHTML =
+  individualEvents.map(eventCard).join("");
 
-  $("groupEventGrid").innerHTML =
-    groupEvents.map(eventCard).join("");
+$("groupEventGrid").innerHTML =
+  groupEvents.map(eventCard).join("");
 
-  $("individualEmpty").style.display =
-    individualEvents.length ? "none" : "block";
+$("individualEmpty").style.display =
+  individualEvents.length ? "none" : "block";
 
-  $("groupEmpty").style.display =
-    groupEvents.length ? "none" : "block";
+$("groupEmpty").style.display =
+  groupEvents.length ? "none" : "block";
 
-  $("emptyNote").style.display =
-    d.events.length ? "none" : "block";
-
+$("emptyNote").style.display =
+  d.events.length ? "none" : "block";
   // Live Standing donut chart.
   let angle = 0;
 
