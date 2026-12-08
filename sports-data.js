@@ -123,6 +123,16 @@ window.RUWWAD_SPORTS = {
     { place: 3, name: "Red" }
   ]
 },
+     {
+      name: "Penalty Shootout Girls",
+      status: "upcoming",
+      winners: []
+    },
+     {
+      name: "Penalty Shootout Boys",
+      status: "upcoming",
+      winners: []
+    },
 
 
   ]
