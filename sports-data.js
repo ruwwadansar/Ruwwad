@@ -107,9 +107,9 @@ window.RUWWAD_SPORTS = {
   status: "finished",
   resultType: "individual",
   winners: [
-    { place: 1, name: "Shabil", group: "Green" },
-    { place: 2, name: "Ayman", group: "White" },
-    { place: 3, name: "Nahayan", group: "Red" }
+    { place: 1, name: "White" },
+    { place: 2, name: "Green" },
+    { place: 3, name: "Red" }
   ]
 },
      {
@@ -126,12 +126,20 @@ window.RUWWAD_SPORTS = {
      {
       name: "Penalty Shootout Girls",
       status: "upcoming",
-      winners: []
+      winners: [
+         { place: 1, name: "Raees", group: "Green" },
+    { place: 2, name: "Nihal", group: "Red" },
+    { place: 3, name: "Adeel Abdurahman", group: "Blue" }
+      ]
     },
      {
       name: "Penalty Shootout Boys",
       status: "upcoming",
-      winners: []
+      winners: [
+         { place: 1, name: "Raees", group: "Green" },
+    { place: 2, name: "Nihal", group: "Red" },
+    { place: 3, name: "Adeel Abdurahman", group: "Blue" }
+      ]
     },
 
 
