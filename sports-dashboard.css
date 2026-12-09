@@ -24,3 +24,39 @@
 .sports-footer{background:#06142e;color:#c8d0df;padding:24px 0;font-size:12px}.sports-footer .sports-shell{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.sports-footer a{color:white;text-decoration:none;font-weight:800}body.sports-modal-open{overflow:hidden}
 @media(max-width:800px){.sports-live-layout{grid-template-columns:1fr;padding:22px}.sports-chart-card{min-height:330px}.sports-modal-panel{max-height:92vh}.sports-modal-head{padding:20px 22px}.sports-modal-head h2{font-size:21px}}
 @media(max-width:600px){.sports-shell{width:calc(100% - 32px)}.sports-hero{padding:54px 0 48px}.sports-hero h1{letter-spacing:-2px}.sports-intro{font-size:15px}.sports-content{padding:42px 0 55px}.sports-section-head{align-items:start;flex-direction:column}.sports-section-head h2{font-size:27px}.sports-stats{gap:8px}.sports-stat{padding:14px 11px}.sports-stat strong{font-size:23px}.sports-stat span{font-size:9px}.sports-event-grid,.sports-history-grid{grid-template-columns:1fr}.sports-event-card{padding:17px}.sports-live-layout{padding:16px}.sports-summary-cards{gap:7px}.sports-summary{padding:14px 6px}.sports-summary strong{font-size:25px}.sports-summary span{font-size:8px}.sports-group-list{gap:7px}.sports-modal{padding:10px}.sports-modal-panel{border-radius:17px}.sports-history-toolbar{padding:16px;flex-direction:column}.sports-history-grid{padding:0 16px 20px}.sports-footer .sports-shell{flex-direction:column}}
+/* RUWWAD Light Group Winner Colours */
+
+.sports-podium .sports-winner.group-blue {
+  background-color: #b1ccf8 !important;
+  color: #15213a !important;
+  border-color: #b1ccf8 !important;
+}
+
+.sports-podium .sports-winner.group-red {
+  background-color: #ffd0d2 !important;
+  color: #15213a !important;
+  border-color: #ffd0d2 !important;
+}
+
+.sports-podium .sports-winner.group-white {
+  background-color: #e9edf3 !important;
+  color: #15213a !important;
+  border-color: #e9edf3 !important;
+}
+
+.sports-podium .sports-winner.group-green {
+  background-color: #b9f0df !important;
+  color: #15213a !important;
+  border-color: #b9f0df !important;
+}
+
+.sports-podium .sports-winner.group-blue strong,
+.sports-podium .sports-winner.group-blue small,
+.sports-podium .sports-winner.group-red strong,
+.sports-podium .sports-winner.group-red small,
+.sports-podium .sports-winner.group-white strong,
+.sports-podium .sports-winner.group-white small,
+.sports-podium .sports-winner.group-green strong,
+.sports-podium .sports-winner.group-green small {
+  color: #15213a !important;
+}
