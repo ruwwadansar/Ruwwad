@@ -73,36 +73,52 @@
     stat(d.totalStudents || "—", "Total students");
 
   // Render the winners of one event.
-  const podium = event => {
-    if (!(event.winners || []).length) {
-      return '<p class="sports-no-result">Results will be added after the event.</p>';
-    }
+  
+const podium = event => {
+  if (!(event.winners || []).length) {
+    return '<p class="sports-no-result">Results will be added after the event.</p>';
+  }
 
-    const isGroup = event.resultType === "group";
+  const isGroup = event.resultType === "group";
 
-    return [1, 2, 3].map(place => {
-      const winner = event.winners.find(item => Number(item.place) === place);
-      if (!winner) return "";
+  return [1, 2, 3].map(place => {
+    const winner = event.winners.find(
+      item => Number(item.place) === place
+    );
 
-      const winnerName = isGroup
-  ? `${esc(winner.group || winner.name)} Group`
-  : esc(winner.name);
+    if (!winner) return "";
 
-const subLabel = isGroup
-  ? "Group"
-  : `${esc(winner.group)} Group`;
+    const groupName = isGroup
+      ? (winner.group || winner.name)
+      : winner.group;
 
-      return `
-        <div class="sports-winner ${["", "first", "second", "third"][place]}">
-          <span class="sports-medal">${medals[place]}</span>
-          <div>
-            <strong>${winnerName}</strong>
-            <small>${subLabel}</small>
-          </div>
+    const groupClass = ({
+      blue: "group-blue",
+      red: "group-red",
+      green: "group-green",
+      white: "group-white"
+    })[String(groupName || "").trim().toLowerCase()] || "";
+
+    const winnerName = isGroup
+      ? `${esc(groupName)} Group`
+      : esc(winner.name);
+
+    const subLabel = isGroup
+      ? "Group"
+      : `${esc(winner.group)} Group`;
+
+    return `
+      <div class="sports-winner ${["", "first", "second", "third"][place]} ${groupClass}">
+        <span class="sports-medal">${medals[place]}</span>
+        <div>
+          <strong>${winnerName}</strong>
+          <small>${subLabel}</small>
         </div>
-      `;
-    }).join("");
-  };
+      </div>
+    `;
+  }).join("");
+};
+
 
   // Event card.
   const eventCard = event => {
