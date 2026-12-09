@@ -125,8 +125,12 @@ window.RUWWAD_SPORTS = {
 },
      {
       name: "Penalty Shootout Girls",
-      status: "upcoming",
-      winners: []
+      status: "finished",
+      winners: [
+         { place: 1, name: "White" },
+    { place: 2, name: "Green" },
+    { place: 3, name: "Red" }
+      ]
     },
      {
       name: "Penalty Shootout Boys",
