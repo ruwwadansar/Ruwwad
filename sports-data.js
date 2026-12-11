@@ -157,14 +157,25 @@ window.RUWWAD_SPORTS = {
   ]
     },
 {
-      name: "Basket Throw",
-      status: "upcoming",
+      name: "Basket Throw Girls",
+      status: "finished",
   resultType: "group",
   points: { first: 10, second: 5, third: 3 },
   winners: [
-    { place: 1, name: "White" },
-    { place: 2, name: "Blue" },
+    { place: 1, name: "Blue" },
+    { place: 2, name: "Red" },
     { place: 3, name: "Green" }
+  ]
+    },
+     {
+      name: "Basket Throw Boys",
+      status: "finished",
+  resultType: "group",
+  points: { first: 10, second: 5, third: 3 },
+  winners: [
+    { place: 1, name: "Green" },
+    { place: 2, name: "White" },
+    { place: 3, name: "Red" }
   ]
     },
 
